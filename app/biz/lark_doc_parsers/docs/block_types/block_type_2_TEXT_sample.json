@@ -1,0 +1,25 @@
+{
+    "block_id": "RLyldKxYoo5ouKxYWnKcf79Onif",
+    "block_type": 2,
+    "parent_id": "II2fdvntRoxNZmxqVJAcV05pn2C",
+    "text": {
+        "elements": [
+            {
+                "text_run": {
+                    "content": "",
+                    "text_element_style": {
+                        "bold": false,
+                        "inline_code": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false
+                    }
+                }
+            }
+        ],
+        "style": {
+            "align": 1,
+            "folded": false
+        }
+    }
+}

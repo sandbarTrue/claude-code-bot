@@ -1,0 +1,25 @@
+{
+    "block_id": "doxcnac0P0eb7EG6RugaW4GIf8e",
+    "block_type": 12,
+    "bullet": {
+        "elements": [
+            {
+                "text_run": {
+                    "content": "无序列表4",
+                    "text_element_style": {
+                        "bold": false,
+                        "inline_code": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false
+                    }
+                }
+            }
+        ],
+        "style": {
+            "align": 1,
+            "folded": false
+        }
+    },
+    "parent_id": "doxcnLarQlD2vJnZkuSWS8HLAnf"
+}

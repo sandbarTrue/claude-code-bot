@@ -1,0 +1,15 @@
+{
+    "block_id": "doxcnhi4rfWliBrFcDALWGQh6Th",
+    "block_type": 19,
+    "callout": {
+        "background_color": 2,
+        "border_color": 2,
+        "emoji_id": "trophy"
+    },
+    "children": [
+        "doxcnoyRNhnN2kis05NiJDTaG6d",
+        "doxcnsf3IqRyitexG0GaFFvFzsb",
+        "doxcnN7teNcJABnVUJWzfrVGVmd"
+    ],
+    "parent_id": "doxcnXVqHI428OeRnkJAFhdo4Gf"
+}

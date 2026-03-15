@@ -1,0 +1,26 @@
+{
+    "block_id": "doxcnevxaIgjDWt1MtpqzHPFXtg",
+    "block_type": 17,
+    "parent_id": "doxcn1DDJ0zfweqRfMFABUUGpMM",
+    "todo": {
+        "elements": [
+            {
+                "text_run": {
+                    "content": "任务完成",
+                    "text_element_style": {
+                        "bold": false,
+                        "inline_code": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false
+                    }
+                }
+            }
+        ],
+        "style": {
+            "align": 1,
+            "done": true,
+            "folded": false
+        }
+    }
+}

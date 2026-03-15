@@ -1,0 +1,58 @@
+{
+    "block_id": "BRk5dUE3coPOR3xQwjacZtmRnyF",
+    "block_type": 31,
+    "children": [
+        "WLzfdOQ17o5ZitxrrWjcS8UZnNc",
+        "HPLSdA27eoBvXdx8vzKces3Vnwd",
+        "NJsyd9lSlonHB7xlEd6cuzA6nlO",
+        "BhUodcixQocrQdxQPy9cKcRmnQc",
+        "CMOkdus2Jo0Hnixilknc3rhrn5d",
+        "GIEcdCeJNotuHgxXHvtcABMpnib"
+    ],
+    "parent_id": "II2fdvntRoxNZmxqVJAcV05pn2C",
+    "table": {
+        "cells": [
+            "WLzfdOQ17o5ZitxrrWjcS8UZnNc",
+            "HPLSdA27eoBvXdx8vzKces3Vnwd",
+            "NJsyd9lSlonHB7xlEd6cuzA6nlO",
+            "BhUodcixQocrQdxQPy9cKcRmnQc",
+            "CMOkdus2Jo0Hnixilknc3rhrn5d",
+            "GIEcdCeJNotuHgxXHvtcABMpnib"
+        ],
+        "property": {
+            "column_size": 3,
+            "column_width": [
+                100,
+                100,
+                100
+            ],
+            "merge_info": [
+                {
+                    "col_span": 3,
+                    "row_span": 1
+                },
+                {
+                    "col_span": 1,
+                    "row_span": 1
+                },
+                {
+                    "col_span": 1,
+                    "row_span": 1
+                },
+                {
+                    "col_span": 1,
+                    "row_span": 1
+                },
+                {
+                    "col_span": 1,
+                    "row_span": 1
+                },
+                {
+                    "col_span": 1,
+                    "row_span": 1
+                }
+            ],
+            "row_size": 2
+        }
+    }
+}

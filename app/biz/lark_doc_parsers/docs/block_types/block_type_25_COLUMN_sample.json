@@ -1,0 +1,13 @@
+{
+    "block_id": "doxcnVpu4TClBRcE9ZxKKfRw7Bd",
+    "block_type": 25,
+    "children": [
+        "doxcndpDA3GA50xLeLcjMZJ0Gvf",
+        "doxcnOWc3MBRsa3dmnhfQpilncc",
+        "doxcneKrMIkDfRL5EyOHsh9mjzg"
+    ],
+    "grid_column": {
+        "width_ratio": 9
+    },
+    "parent_id": "doxcnihSKn7bz553Xudd4xGlmih"
+}

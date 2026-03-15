@@ -1,0 +1,10 @@
+{
+    "add_ons": {
+        "component_id": "",
+        "component_type_id": "blk_6454ecf258820001c76dba3f",
+        "record": "{\"branch\":\"\",\"cluster\":\"default\",\"endpoint_id\":3390228,\"psm\":\"bytedance.ai4se.knowledge_admin\",\"version\":\"\"}"
+    },
+    "block_id": "ZSagdl4YsoICG9xp4gbcv18QnFc",
+    "block_type": 40,
+    "parent_id": "II2fdvntRoxNZmxqVJAcV05pn2C"
+}

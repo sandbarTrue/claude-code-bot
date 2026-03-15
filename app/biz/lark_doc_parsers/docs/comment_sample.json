@@ -1,0 +1,122 @@
+{
+  "code": 0,
+  "data": {
+    "has_more": false,
+    "items": [
+      {
+        "comment_id": "7535724488866660380",
+        "create_time": 1754547583,
+        "is_solved": false,
+        "is_whole": false,
+        "quote": "//引用中代码块\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n    fmt.Println(\"Hello, World!\")\n}\n",
+        "reply_list": {
+          "replies": [
+            {
+              "content": {
+                "elements": [
+                  {
+                    "docs_link": null,
+                    "person": null,
+                    "text_run": {
+                      "text": "code模块需要重新处理"
+                    },
+                    "type": "text_run"
+                  }
+                ]
+              },
+              "create_time": 1754547583,
+              "extra": {
+                "image_list": []
+              },
+              "reply_id": "7535724488886337538",
+              "update_time": 1754547583,
+              "user_id": "ou_89471526322102d39724a8f0fdcded2c"
+            },
+            {
+              "content": {
+                "elements": [
+                  {
+                    "docs_link": null,
+                    "person": null,
+                    "text_run": {
+                      "text": "原因：IDP服务给出的格式类似于HTML"
+                    },
+                    "type": "text_run"
+                  }
+                ]
+              },
+              "create_time": 1754547596,
+              "extra": {
+                "image_list": []
+              },
+              "reply_id": "7535724544508559361",
+              "update_time": 1754547596,
+              "user_id": "ou_89471526322102d39724a8f0fdcded2c"
+            },
+            {
+              "content": {
+                "elements": [
+                  {
+                    "docs_link": null,
+                    "person": null,
+                    "text_run": {
+                      "text": "方法， 去除&lt;&gt;等HTML标签，并且前后补```{code_type}"
+                    },
+                    "type": "text_run"
+                  }
+                ]
+              },
+              "create_time": 1754547633,
+              "extra": {
+                "image_list": []
+              },
+              "reply_id": "7535724705287815196",
+              "update_time": 1754547633,
+              "user_id": "ou_89471526322102d39724a8f0fdcded2c"
+            }
+          ]
+        },
+        "solver_user_id": null,
+        "update_time": 1754547633,
+        "user_id": "ou_89471526322102d39724a8f0fdcded2c"
+      },
+      {
+        "comment_id": "7579470922966174671",
+        "create_time": 1764733093,
+        "is_solved": false,
+        "is_whole": false,
+        "quote": "飞书层级bug测试",
+        "reply_list": {
+          "replies": [
+            {
+              "content": {
+                "elements": [
+                  {
+                    "docs_link": null,
+                    "person": null,
+                    "text_run": {
+                      "text": "评论测试"
+                    },
+                    "type": "text_run"
+                  }
+                ]
+              },
+              "create_time": 1764733093,
+              "extra": {
+                "image_list": []
+              },
+              "reply_id": "7579470922986294226",
+              "update_time": 1764733093,
+              "user_id": "ou_89471526322102d39724a8f0fdcded2c"
+            }
+          ]
+        },
+        "solver_user_id": null,
+        "update_time": 1764733093,
+        "user_id": "ou_89471526322102d39724a8f0fdcded2c"
+      }
+    ],
+    "page_token": "7579470922966174671"
+  },
+  "msg": "Success"
+}

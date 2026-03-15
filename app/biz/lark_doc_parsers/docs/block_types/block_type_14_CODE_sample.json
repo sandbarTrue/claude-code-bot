@@ -1,0 +1,37 @@
+{
+    "block_id": "doxcnsdDke7IgNsGTSsLfQRjs25",
+    "block_type": 14,
+    "code": {
+        "elements": [
+            {
+                "text_run": {
+                    "content": "//JAVA代码块\npublic class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n",
+                    "text_element_style": {
+                        "bold": false,
+                        "inline_code": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false
+                    }
+                }
+            },
+            {
+                "text_run": {
+                    "content": "}",
+                    "text_element_style": {
+                        "bold": false,
+                        "inline_code": false,
+                        "italic": false,
+                        "strikethrough": false,
+                        "underline": false
+                    }
+                }
+            }
+        ],
+        "style": {
+            "language": 29,
+            "wrap": false
+        }
+    },
+    "parent_id": "doxcnxO8ULgeoRhnnxYBsw9ebAc"
+}

@@ -1,0 +1,28 @@
+❓ AskUserQuestion 工具执行中: AskUserQuestion:5...
+参数: {
+  "questions": [
+    {
+      "question": "你目前主要使用哪种编程语言？",
+      "header": "编程语言",
+      "options": [
+        {
+          "label": "JavaScript/TypeScript",
+          "description": "前端或Node.js开发"
+        },
+        {
+          "label": "Python",
+          "description": "数据科学、后端开发"
+        },
+        {
+          "label": "Java",
+          "description": "企业级应用开发"
+        },
+        {
+          "label": "其他语言",
+          "description": "请具体说明"
+        }
+      ],
+      "multiSelect": false
+    }
+  ]
+}
